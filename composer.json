@@ -2,7 +2,7 @@
     "name": "plain/kirby-map",
     "description": "Geolocation field & map block: All you need for a map on your website",
     "type": "kirby-plugin",
-    "version": "3.0.0",
+    "version": "3.0.1",
     "homepage": "https://github.com/plain-solutions-gmbh/",
     "license": "MIT",
     "authors": [
@@ -13,6 +13,9 @@
     ],
     "require": {
         "getkirby/composer-installer": "^1.1"
+    },
+    "conflict": {
+        "getkirby/cms": "<6.0"
     },
     "extra": {
         "title": "Map Suite",
